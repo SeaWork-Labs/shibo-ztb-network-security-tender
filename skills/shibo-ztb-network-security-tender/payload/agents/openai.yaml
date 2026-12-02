@@ -1,0 +1,13 @@
+display_name: 网络安全招标信息助手
+display_name_en: Network Security Tender Information Assistant
+short_description: 查询防火墙、WAF、态势感知、等保测评、渗透测试等网络安全采购招标项目
+description: 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据，支持网络安全设备、安全服务与等保合规采购招标信息检索、筛选、项目汇总和原文核验。
+default_prompt: 使用 $shibo-ztb-network-security-tender 查询防火墙、WAF、态势感知、等保测评或渗透测试等网络安全采购招标信息，按地区、时间、金额和项目类型筛选，并附原文链接。
+examples_zh:
+  - 查询近30天全国网络安全设备采购招标公告
+  - 筛选某省等保测评与密评服务采购项目
+  - 查询安全厂商近期中标项目
+examples_en:
+  - Find recent network-security equipment procurement tenders nationwide.
+  - Filter 等保 assessment and cryptographic evaluation service procurements in a province.
+  - Find recent awards won by a security vendor.
